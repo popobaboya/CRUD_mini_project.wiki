@@ -25,20 +25,34 @@ CRUD 기능을 하는 함수들과 fileIO 함수, 검색함수, 상품선택함�
 소비자모드 메뉴 출력함수, 관리자모드 메뉴 출력함수, 동전리필 함수, 비밀번호 변경 함수를 포함한 헤더파일
 
 ## 2) 함수 종류
-* int addProduct(Product *p);
-* void readProduct(Product p);
-* void loopRead(Product *p[], int curi);
-* void updateProduct(Product *p[],int curi);
-* void deleteProduct(Product *p[],int curi);
-* int selectNum(Product *p[], int curi);
-* int loadData(Product *p[]);
-* void saveData(Product *p[],int count);
-* void searchName(Product *s[], int curi);
-* void buyProduct(Product *p[], Coin *coin, int curi);
-* int listConsumer();
-* int listAdministrator();
-* int coinRefill(Coin *coin);
-* int changePassword(char* password);
+* int addProduct(Product *p);   
+사용자로부터 새로운 상품의 정보를 입력받아 구조체 배열에 새로운 상품을 추가하는 함수
+* void readProduct(Product p);   
+하나의 구조체 정보를 출력하는 함수
+* void loopRead(Product *p[], int curi);   
+readProduct 함수를 사용하여 모든 상품의 정보를 출력하는 함수 
+* void updateProduct(Product *p[],int curi);   
+사용자가 선택한 상품의 정보를 사용자가 원하는 내용으로 수정하는 함수
+* void deleteProduct(Product *p[],int curi);   
+사용자가 선택한 상품을 삭제하는 함수
+* int selectNum(Product *p[], int curi);   
+상품 리스트를 출력하고 사용자로부터 원하는 번호를 입력받아 반환하는 함수
+* int loadData(Product *p[]);   
+프로그램이 시작할 때 product.txt 파일로부터 상품 정보를 읽어오는 함수
+* void saveData(Product *p[],int count);   
+상품 정보를 product.txt 파일에 저장하는 함수
+* void searchName(Product *s[], int curi);   
+사용자가 입력한 문자를 포함하는 모든 상품의 정보를 출력하는 함수
+* void buyProduct(Product *p[], Coin *coin, int curi);   
+사용자가 상품을 선택하고 돈을 투입하면 상품과 거스름돈을 출력하고 자판기가 가지고 있는 동전의 개수를 수정하는 함수
+* int listConsumer();   
+소비자 모드의 메뉴를 출력하는 함수
+* int listAdministrator();   
+관리자 모드의 메뉴를 출력하는 함수
+* int coinRefill(Coin *coin);   
+자판기가 가지고 있는 동전의 개수를 사용자가 입력한 만큼 채우는 함수
+* int changePassword(char* password);   
+관리자 모드로 들어가기 위해 필요한 비밀번호를 사용자가 입력한 번호로 수정하는 함수
 
 
 ## 3) 프로젝트에서 사용한 구조체
